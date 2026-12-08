@@ -6,10 +6,10 @@ public class App {
         
         System.out.println(" First number?");
         int first = in.nextInt();
-        //asking printer to print second name
+        //asking printer for second name
         System.out.println("Last number?");
         int last = in.nextInt();
         
-        for ( int b = first; c <= last; b++) {
+        for (  int b = first; c <= last; b++) {
             System.out.println(a);
         }
